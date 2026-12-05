@@ -19,6 +19,7 @@
 ||abook-club.ru
 ||academy.terrasoft.ua
 ||acclaimedvideogames.com
+||accounts.google.com
 ||activatica.org
 ||adbappcontrol.com
 ||adguard-vpn.com
@@ -235,6 +236,7 @@
 ||clickup.com
 ||clients6.google.com
 ||clip.opus.pro
+||cloudcode-pa.googleapis.com
 ||cloudflare.com
 ||cloudflarestatus.com
 ||cloudflarestorage.com
@@ -288,6 +290,7 @@
 ||cyberghostvpn.com
 ||cyxymu.info
 ||daemon-tools.cc
+||daily-cloudcode-pa.googleapis.com
 ||dailylviv.com
 ||danbooru.donmai.us
 ||dashboard.algolia.com
@@ -661,6 +664,7 @@
 ||jetbrains.com
 ||jetbrains.space
 ||jetbrains.team
+||jetski-webchannel.googleapis.com
 ||jinxxy.com
 ||jnn-pa.googleapis.com
 ||joesandbox.com
@@ -830,6 +834,7 @@
 ||musicbrainz.org
 ||musixmatch.com
 ||mw2.wiki
+||myaccount.google.com
 ||myanimelist.net
 ||mydoramy.club
 ||myheritage.com
@@ -906,6 +911,7 @@
 ||nxp.com
 ||oaistatic.com
 ||oaiusercontent.com
+||oauth2.googleapis.com
 ||obozrevatel.com
 ||ocbase.com
 ||ocstore.com
@@ -924,6 +930,7 @@
 ||openai.com
 ||opencode.ai
 ||openh264.org
+||openidconnect.googleapis.com
 ||openmedia.io
 ||openrailwaymap.org
 ||openrouter.ai
@@ -1162,6 +1169,7 @@
 ||searchfloor.org
 ||seasonvar.ru
 ||seconddinnertech.com
+||securetoken.googleapis.com
 ||selezen.org
 ||semnasem.org
 ||semrush.com
@@ -1522,6 +1530,7 @@
 ||wpengine.com
 ||wunderground.com
 ||wwnd.space
+||www.googleapis.com
 ||www3.corsair.com
 ||x-minus.pro
 ||x.ai
